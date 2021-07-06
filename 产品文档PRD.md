@@ -48,15 +48,15 @@
 
 #### PRD3：CMS产品信息设计
 
-1.[CMS产品架构图]()
+1.[CMS产品架构图](https://dengyingxin.github.io/APP_CMS/#id=wvc9to&p=cms%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84%E5%9B%BE&g=1)
 
 2.[用户流程图](https://dengyingxin.github.io/APP_Team/#id=627ngm&p=%E7%94%A8%E6%88%B7%E6%B5%81%E7%A8%8B%E5%9B%BE&g=1&sc=2)
 
 #### PRD4： 前端产品与CMS产品交互性
 
 * 前端产品与CMS产品具有**2个**交互功能逻辑，详细见：
-  * [逻辑一：审核员审核用户上传定制的语音包]()
-  * [逻辑二：管理员回复用户的反馈]()
+  * [逻辑一：审核员审核用户](https://dengyingxin.github.io/APP_CMS/#id=8oxrjz&p=%E9%80%BB%E8%BE%911&g=1)
+  * [逻辑二：管理员对内容进行编辑管理](https://dengyingxin.github.io/APP_CMS/#id=htbusb&p=%E9%80%BB%E8%BE%912&g=1)
 
 #### PRD5： 前端产品逻辑性
 
