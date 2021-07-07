@@ -16,4 +16,4 @@ APP_team仓库
 APP_CMS仓库
 
 * issues共21条，[issues链接](https://github.com/dengyingxin/APP_CMS/issues)
-* “提交”共条，
+* “提交”共10条，[提交链接](https://github.com/dengyingxin/APP_CMS/graphs/commit-activity)
